@@ -6,6 +6,3 @@ masque://fc10279d-22c1-4b3b-9e7d-5c6210e4d97d?key=MIGHAgEAMBMGByqGSM49AgEGCCqGSM
 
 masque://fc10279d-22c1-4b3b-9e7d-5c6210e4d97d?key=MIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg-lvvVqIMhQ1qtMNfaesN39LvvIjjKlbIbQK3qkItxMyhRANCAASG8obkTOTbEelGtreUqAKtMa-fDQuksKpgWORK4tLhJmJH0C3_3bm1ou_VUl_Gi9a8KF-vbtREgaMIfVJgZL4j&peer=MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r-_h4mcG7SxI8tsW8OR1A5tv_zCzVbCRRh2t87_kxnP6lAy0lkr7qYwu-ox-k3dr6w&addr=172.16.0.2&endpoint6=[2606:4700:103::2]:443&transport=h2&endpoint=162.159.199.2:1701&split=sni&junk=firewall&sni=www.cloudflare.com&v2bait=1&framing=h3&cfwarp=masque&cfscan=5&cfobfs=automatic&cfkey=eb591b36&cfdef=162.159.198.2:443#pooriam%2010%20%C2%B7%20162.159.199.2:1701
 
-aether://162.159.199.2:1701?protocol=masque&scan=balanced&ip=v4&transport=h3&opener=stun&fingerprint=semi-python#pooria🥷🏻🚨
-
-aether://162.159.198.2:1701?protocol=masque&scan=balanced&ip=v4&transport=h3&opener=stun&fingerprint=semi-python#%E2%9A%A1%20POORIA
