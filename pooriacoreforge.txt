@@ -9,8 +9,3 @@ masque://fc10279d-22c1-4b3b-9e7d-5c6210e4d97d?key=MIGHAgEAMBMGByqGSM49AgEGCCqGSM
 aether://162.159.199.2:1701?protocol=masque&scan=balanced&ip=v4&transport=h3&opener=stun&fingerprint=semi-python#pooria🥷🏻🚨
 
 aether://162.159.198.2:1701?protocol=masque&scan=balanced&ip=v4&transport=h3&opener=stun&fingerprint=semi-python#%E2%9A%A1%20POORIA
-
-aether://162.159.198.2:1701?protocol=masque&scan=balanced&ip=v4&transport=h3&opener=stun&psiphon=chain&psiphon_mode=auto&region=DE#%F0%9F%87%A9%F0%9F%87%AA%20POORIA
-
-aether://162.159.198.2:1701?protocol=masque&scan=balanced&ip=v4&transport=h3&opener=stun&psiphon=chain&psiphon_mode=auto&region=FI#%F0%9F%87%AB%F0%9F%87%AE%20POORIA
-
